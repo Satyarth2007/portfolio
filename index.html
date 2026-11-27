@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Satyarth Shukla – Full Stack Developer</title>
+  <meta name="description"
+    content="Portfolio of Satyarth Shukla, full stack developer working with React, TypeScript, Node.js and PostgreSQL.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=DM+Sans:wght@400;500;700&display=swap"
+    rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script type="module" src="js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="font-body antialiased">
+
+  <header class="hdr fixed top-0 inset-x-0 z-50 backdrop-blur bg-bg/80 border-b border-line"
+    style="padding-top:env(safe-area-inset-top,0px)">
+    <nav class="max-w-5xl mx-auto px-5 h-16 flex items-center justify-between" aria-label="Main">
+      <a href="#top" class="font-head font-bold text-lg">Satyarth<span class="text-acc">.</span></a>
+      <ul class="hidden md:flex items-center gap-7 text-sm text-mute">
+        <li><a class="hover:text-ink" href="#about">About</a></li>
+        <li><a class="hover:text-ink" href="#skills">Skills</a></li>
+        <li><a class="hover:text-ink" href="#projects">Projects</a></li>
+        <li><a class="hover:text-ink" href="#certifications">Certifications</a></li>
+        <li><a class="hover:text-ink" href="#contact">Contact</a></li>
+      </ul>
+      <div class="flex items-center gap-2">
+        <a href="resume.pdf" download="resume.pdf"
+          class="px-4 h-10 inline-flex items-center rounded-full bg-acc text-white text-sm font-medium hover:opacity-90 transition">Resume</a>
+        <button id="theme" class="w-10 h-10 rounded-full border border-line grid place-items-center"
+          aria-label="Switch light or dark theme">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round">
+            <circle cx="12" cy="12" r="4" />
+            <path
+              d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+          </svg>
+        </button>
+        <button id="menu" class="md:hidden w-10 h-10 rounded-full border border-line grid place-items-center"
+          aria-label="Open menu" aria-expanded="false" aria-controls="mobile">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </nav>
+    <ul id="mobile" class="hidden md:hidden border-t border-line bg-bg px-5 py-3 text-base">
+      <li><a class="block py-2" href="#about">About</a></li>
+      <li><a class="block py-2" href="#skills">Skills</a></li>
+      <li><a class="block py-2" href="#projects">Projects</a></li>
+      <li><a class="block py-2" href="#certifications">Certifications</a></li>
+      <li><a class="block py-2" href="#contact">Contact</a></li>
+    </ul>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="relative overflow-hidden pt-28 pb-16 sm:pt-36 sm:pb-24">
+      <div class="blob b1" aria-hidden="true"></div>
+      <div class="blob b2" aria-hidden="true"></div>
+      <div class="relative max-w-6xl mx-auto px-5 grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
+        <div>
+          <p class="rise text-mute text-base sm:text-lg" style="animation-delay:.05s">Hi, I’m</p>
+          <h1 class="rise font-head font-extrabold text-4xl sm:text-6xl leading-[1.05] mt-2"
+            style="animation-delay:.2s">Satyarth Shukla</h1>
+          <p class="rise font-head text-xl sm:text-3xl mt-5 text-acc min-h-[2.4rem]" style="animation-delay:.4s"
+            aria-live="polite"><span id="typed"></span><span class="caret" aria-hidden="true"></span></p>
+          <p class="rise max-w-md mt-5 text-mute text-base sm:text-lg leading-relaxed" style="animation-delay:.6s">I
+            build secure web apps with React, TypeScript and Node.js. Scroll down to read more about me.</p>
+          <div class="rise flex flex-wrap gap-3 mt-8" style="animation-delay:.8s">
+            <a href="#projects"
+              class="px-6 py-3 rounded-full bg-acc text-white font-medium hover:opacity-90 transition">See my
+              projects</a>
+            <a href="#contact"
+              class="px-6 py-3 rounded-full border border-line hover:border-acc transition font-medium">Get in touch</a>
+          </div>
+        </div>
+        <div class="rise relative w-64 h-64 sm:w-80 sm:h-80 mx-auto" style="animation-delay:.5s">
+          <svg viewBox="0 0 320 320" class="w-full h-full" role="img" aria-label="Illustration of a developer">
+            <circle cx="160" cy="160" r="150" class="fl" />
+            <circle cx="160" cy="160" r="128" class="fs" />
+            <circle cx="160" cy="160" r="150" fill="none" stroke="var(--acc)" stroke-width="3" stroke-dasharray="6 12"
+              stroke-linecap="round" />
+            <path d="M70 262c6-52 44-76 90-76s84 24 90 76a128 128 0 0 1-180 0z" class="fa" />
+            <circle cx="160" cy="128" r="46" class="fb" />
+            <path d="M116 120c4-34 28-48 52-46 24 2 38 18 36 46-14-14-34-20-52-18-14 2-26 8-36 18z" fill="var(--ink)" />
+            <rect x="112" y="226" width="96" height="58" rx="6" class="fg" />
+            <rect x="120" y="234" width="80" height="42" rx="3" class="fs" />
+            <path d="M138 248l-8 7 8 7M182 248l8 7-8 7M165 246l-10 18" stroke="var(--acc)" stroke-width="3" fill="none"
+              stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span
+            class="float absolute -top-1 right-4 grid place-items-center w-12 h-12 rounded-2xl font-head font-bold text-sm shadow-lg"
+            style="animation-delay:-0s;background:#f7df1e;color:#111">JS</span><span
+            class="float absolute top-24 -left-3 grid place-items-center w-12 h-12 rounded-2xl font-head font-bold text-sm shadow-lg"
+            style="animation-delay:-1.5s;background:#3178c6;color:#fff">TS</span><span
+            class="float absolute bottom-6 -right-2 grid place-items-center w-12 h-12 rounded-2xl font-head font-bold text-sm shadow-lg"
+            style="animation-delay:-3s;background:#61dafb;color:#111">Re</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="max-w-6xl mx-auto px-5 py-16">
+      <h2 class="rv font-head font-bold text-2xl sm:text-3xl">About me</h2>
+      <div class="grid md:grid-cols-2 gap-10 lg:gap-12 mt-8 items-center">
+        <div class="rv">
+          <p class="text-mute leading-relaxed text-base sm:text-lg">I’m a final-year B.Sc. Information Technology
+            student who wants to build a career as a full stack developer. I build web applications with React.js,
+            JavaScript, TypeScript, Node.js and Express.js, design RESTful APIs, implement authentication, and work with
+            relational and document databases.</p>
+          <p class="text-mute leading-relaxed text-base sm:text-lg mt-4">I care about software that is scalable, secure
+            and easy to use.</p>
+          <p class="mt-6 text-sm text-mute">Thakur College of Science and Commerce · Expected graduation 2027</p>
+        </div>
+        <div class="rv ed ed2 rounded-2xl overflow-hidden shadow-2xl" role="img"
+          aria-label="Code editor summarising Satyarth’s profile">
+          <div class="bar flex items-center gap-2 px-4 py-3">
+            <span class="w-3 h-3 rounded-full" style="background:#ff5f56"></span><span class="w-3 h-3 rounded-full"
+              style="background:#ffbd2e"></span><span class="w-3 h-3 rounded-full" style="background:#27c93f"></span>
+            <span class="ml-3 text-xs px-3 py-1 rounded-md" style="background:#0d1220;color:#cfd6ee">about.js</span>
+          </div>
+          <div class="p-4 sm:p-5 text-[11.5px] sm:text-[13px] leading-6 overflow-x-auto" style="counter-reset:l">
+            <div class="ln" style="--i:0"><span class="cm">// about.js</span></div>
+            <div class="ln" style="--i:1"><span class="k">const</span> satyarth = {</div>
+            <div class="ln" style="--i:2"> <span class="pr">role</span>: <span class="s">"Full Stack Developer"</span>,
+            </div>
+            <div class="ln" style="--i:3"> <span class="pr">education</span>: <span class="s">"B.Sc. IT, Thakur
+                College"</span>,</div>
+            <div class="ln" style="--i:4"> <span class="pr">graduating</span>: <span class="s">2027</span>,</div>
+            <div class="ln" style="--i:5"> <span class="pr">skills</span>: [<span class="s">"React"</span>, <span
+                class="s">"TypeScript"</span>,</div>
+            <div class="ln" style="--i:6"> <span class="s">"Node.js"</span>, <span class="s">"PostgreSQL"</span>],</div>
+            <div class="ln" style="--i:7"> <span class="pr">focus</span>: [<span class="s">"REST APIs"</span>, <span
+                class="s">"JWT auth"</span>,</div>
+            <div class="ln" style="--i:8"> <span class="s">"RBAC"</span>],</div>
+            <div class="ln" style="--i:9"> <span class="pr">building</span>: <span class="s">"SealNet"</span>,</div>
+            <div class="ln" style="--i:10"> <span class="pr">openTo</span>: <span class="s">"Internships, junior
+                roles"</span></div>
+            <div class="ln" style="--i:11">};</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="max-w-5xl mx-auto px-5 py-16">
+      <h2 class="rv font-head font-bold text-2xl sm:text-3xl">Skills</h2>
+      <div id="skillCloud" class="rv flex flex-wrap justify-center gap-x-2 sm:gap-x-6 gap-y-8 mt-10"></div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="max-w-5xl mx-auto px-5 py-16">
+      <h2 class="rv font-head font-bold text-2xl sm:text-3xl">Projects</h2>
+      <div class="grid lg:grid-cols-3 md:grid-cols-2 gap-6 mt-8">
+        <article class="rv card rounded-2xl p-6 flex flex-col">
+          <div class="mb-4" data-art="expense"></div>
+          <h3 class="font-head font-semibold text-lg">ExpenseDekho</h3>
+          <p class="text-acc2 text-sm font-medium mt-1">Full stack expense tracker</p>
+          <ul class="mt-4 space-y-2 text-sm text-mute leading-relaxed list-disc pl-4">
+            <li>Multi-tenant expense management with transaction tracking and financial reporting.</li>
+            <li>JWT refresh token rotation, session management and secure authentication.</li>
+            <li>Bank statement imports and background job processing.</li>
+          </ul>
+          <div class="flex flex-wrap gap-2 mt-5" data-tags="React.js,TypeScript,Node.js,Express.js,PostgreSQL,Redis">
+          </div>
+          <a class="mt-auto pt-5 text-sm font-medium text-acc hover:underline"
+            href="https://github.com/Satyarth2007/Expense-Tracker" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
+        <article class="rv card rounded-2xl p-6 flex flex-col">
+          <div class="mb-4" data-art="seal"></div>
+          <h3 class="font-head font-semibold text-lg">SealNet</h3>
+          <p class="text-acc2 text-sm font-medium mt-1">Campus recruitment automation platform</p>
+          <ul class="mt-4 space-y-2 text-sm text-mute leading-relaxed list-disc pl-4">
+            <li>A central platform that streamlines college placement workflows.</li>
+            <li>Role-based access for students, TPOs, HoDs and company HR.</li>
+            <li>Student registration, eligibility management and application tracking.</li>
+          </ul>
+          <div class="flex flex-wrap gap-2 mt-5" data-tags="React.js,Node.js,Express.js,MongoDB"></div>
+          <a class="mt-auto pt-5 text-sm font-medium text-acc hover:underline"
+            href="https://github.com/Satyarth2007/CRAP" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
+        <article class="rv card rounded-2xl p-6 flex flex-col md:col-span-2 lg:col-span-1">
+          <div class="mb-4" data-art="uinexa"></div>
+          <h3 class="font-head font-semibold text-lg">UINexa</h3>
+          <p class="text-acc2 text-sm font-medium mt-1">UI generation and consistency platform (in progress)</p>
+          <ul class="mt-4 space-y-2 text-sm text-mute leading-relaxed list-disc pl-4">
+            <li>Generates UI and checks designs for consistency.</li>
+            <li>Structured JSON-based UI blueprints and component rendering workflows.</li>
+          </ul>
+          <div class="flex flex-wrap gap-2 mt-5" data-tags="React.js,TypeScript,Tailwind CSS,Node.js,MongoDB"></div>
+          <a class="mt-auto pt-5 text-sm font-medium text-acc hover:underline"
+            href="https://github.com/Satyarth2007/UINexa" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="max-w-5xl mx-auto px-5 py-16">
+      <h2 class="rv font-head font-bold text-2xl sm:text-3xl">Certifications</h2>
+      <div class="grid sm:grid-cols-2 gap-5 mt-8">
+        <button type="button" data-cert="certificates/python.jpg" data-title="Python Programming – Udemy"
+          class="rv card rounded-2xl p-5 flex items-center gap-4 w-full text-left cursor-pointer">
+          <span class="grid place-items-center w-11 h-11 rounded-xl shrink-0 bg-acc text-white">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="9" r="6" />
+              <path d="M8.5 14.5 7 22l5-3 5 3-1.5-7.5" />
+            </svg>
+          </span>
+          <div>
+            <p class="font-semibold">Python Programming</p>
+            <p class="text-mute text-sm">Udemy · Click to view</p>
+          </div>
+        </button>
+        <button type="button" data-cert="certificates/python.jpg" data-title="Python Programming – Udemy"
+          class="rv card rounded-2xl p-5 flex items-center gap-4 w-full text-left cursor-pointer">
+          <span class="grid place-items-center w-11 h-11 rounded-xl shrink-0 bg-acc text-white">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="9" r="6" />
+              <path d="M8.5 14.5 7 22l5-3 5 3-1.5-7.5" />
+            </svg>
+          </span>
+          <div>
+            <p class="font-semibold">React.js</p>
+            <p class="text-mute text-sm">Simplilearn · Click to view</p>
+          </div>
+        </button>
+        <button type="button" data-cert="certificates/python.jpg" data-title="Python Programming – Udemy"
+          class="rv card rounded-2xl p-5 flex items-center gap-4 w-full text-left cursor-pointer">
+          <span class="grid place-items-center w-11 h-11 rounded-xl shrink-0 bg-acc text-white">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="9" r="6" />
+              <path d="M8.5 14.5 7 22l5-3 5 3-1.5-7.5" />
+            </svg>
+          </span>
+          <div>
+            <p class="font-semibold">Data Structure & Algorithms</p>
+            <p class="text-mute text-sm">Udemy · Click to view</p>
+          </div>
+        </button>
+        <button type="button" data-cert="certificates/python.jpg" data-title="Python Programming – Udemy"
+          class="rv card rounded-2xl p-5 flex items-center gap-4 w-full text-left cursor-pointer">
+          <span class="grid place-items-center w-11 h-11 rounded-xl shrink-0 bg-acc text-white">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="9" r="6" />
+              <path d="M8.5 14.5 7 22l5-3 5 3-1.5-7.5" />
+            </svg>
+          </span>
+          <div>
+            <p class="font-semibold">[Add Certification]</p>
+            <p class="text-mute text-sm">[Add Issuer] · [Add Year]. view</p>
+          </div>
+        </button>
+        
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="max-w-5xl mx-auto px-5 py-16 pb-24">
+      <div class="rv card rounded-3xl p-8 sm:p-12 text-center">
+        <h2 class="font-head font-bold text-2xl sm:text-4xl">Let’s build something together</h2>
+        <p class="text-mute mt-3 max-w-md mx-auto">I’m open to internships and junior full stack roles. Email is the
+          quickest way to reach me.</p>
+        <div class="flex flex-wrap justify-center gap-3 mt-8">
+          <a href="mailto:satyarthshukla2007@gmail.com"
+            class="px-6 py-3 rounded-full bg-acc text-white font-medium hover:opacity-90 transition">Email me</a>
+          <a href="https://www.linkedin.com/in/satyarth-shukla-8aa763328/" target="_blank" rel="noopener"
+            class="px-6 py-3 rounded-full border border-line hover:border-acc transition font-medium">LinkedIn</a>
+          <a href="https://github.com/Satyarth2007/" target="_blank" rel="noopener"
+            class="px-6 py-3 rounded-full border border-line hover:border-acc transition font-medium">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-line py-8 text-center text-sm text-mute">
+    © <span id="yr"></span> Satyarth Shukla · Mumbai, Maharashtra
+  </footer>
+
+  <div id="resume" class="hidden fixed inset-0 z-[70] bg-black/60 p-4 overflow-y-auto" role="dialog" aria-modal="true"
+    aria-label="Resume">
+    <div
+      class="sheet max-w-2xl mx-auto my-6 bg-surf text-ink rounded-2xl border border-line p-6 sm:p-10 text-sm leading-relaxed">
+      <div class="noprint flex justify-end gap-2 mb-6">
+        <button id="resPrint" class="px-4 py-2 rounded-full bg-acc text-white font-medium">Print or save as PDF</button>
+        <button id="resClose" class="px-4 py-2 rounded-full border border-line font-medium">Close</button>
+      </div>
+      <h2 class="font-head font-extrabold text-2xl">Satyarth Shukla</h2>
+      <p class="text-acc font-medium">Full Stack Developer | Software Engineer</p>
+      <p class="text-mute mt-1">Mumbai, Maharashtra · satyarthshukla2007@gmail.com · github.com/Satyarth2007 ·
+        linkedin.com/in/satyarth-shukla-8aa763328/</p>
+      <h3 class="font-head font-semibold mt-6 border-b border-line pb-1">Summary</h3>
+      <p class="mt-2 text-mute">Final-year B.Sc. IT student aspiring to be a full stack developer. Skilled in React.js,
+        JavaScript, TypeScript, Node.js, Express.js and databases, with experience in RESTful APIs, authentication
+        systems and database-driven applications.</p>
+      <h3 class="font-head font-semibold mt-6 border-b border-line pb-1">Technical skills</h3>
+      <p class="mt-2 text-mute">Java, JavaScript, TypeScript, Python · HTML5, CSS3, React.js, Tailwind CSS, Bootstrap ·
+        Node.js, Express.js, REST APIs · MongoDB, PostgreSQL, MySQL · Git, GitHub, VS Code, Postman · DSA, OOP, DBMS,
+        JWT, RBAC</p>
+      <h3 class="font-head font-semibold mt-6 border-b border-line pb-1">Projects</h3>
+      <p class="mt-2"><b>ExpenseDekho</b> <span class="text-mute">(React.js, TypeScript, Node.js, Express.js,
+          PostgreSQL, Redis)</span><br><span class="text-mute">Multi-tenant expense tracker with JWT refresh token
+          rotation, bank statement imports and background jobs.</span></p>
+      <p class="mt-2"><b>SealNet</b> <span class="text-mute">(React.js, Node.js, Express.js, MongoDB)</span><br><span
+          class="text-mute">Campus recruitment platform with role-based access for students, TPOs, HoDs and company
+          HR.</span></p>
+      <p class="mt-2"><b>UINexa</b> <span class="text-mute">(React.js, TypeScript, Tailwind CSS, Node.js,
+          MongoDB)</span><br><span class="text-mute">UI generation and consistency checking with JSON-based UI
+          blueprints (in progress).</span></p>
+      <h3 class="font-head font-semibold mt-6 border-b border-line pb-1">Education</h3>
+      <p class="mt-2"><b>B.Sc. Information Technology</b>, Thakur College of Science and Commerce <span
+          class="text-mute">· Expected 2027</span></p>
+      <h3 class="font-head font-semibold mt-6 border-b border-line pb-1">Certifications</h3>
+      <p class="mt-2 text-mute">Python Programming (Udemy) · React.js (Simplilearn) · Java and Data Structures (Scaler)
+      </p>
+    </div>
+  </div>
+  <script type="module" src="js/main.js"></script>
+</body>
+
+</html>
